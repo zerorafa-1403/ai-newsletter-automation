@@ -1,28 +1,28 @@
-# 🤖 Gerador de Newsletter Interna com IA
+# 🤖 AI Newsletter Automation
 
 ## 📌 Contexto
 
 Este projeto tem como objetivo criar um **prompt estruturado** capaz de gerar newsletters internas padronizadas para comunicação de novos produtos em empresas de tecnologia.
 
-A ideia é resolver um problema comum: falta de padrão, informações incompletas e dificuldade na comunicação interna.
+A proposta resolve um problema comum em ambientes corporativos: falta de padronização, informações incompletas e dificuldade na comunicação interna.
 
 ---
 
 ## 🎯 Objetivo
 
-Criar um modelo de prompt que permita a qualquer colaborador gerar uma newsletter clara, organizada e pronta para publicação, utilizando apenas informações básicas.
+Desenvolver um modelo de prompt que permita a qualquer colaborador gerar uma newsletter clara, organizada e pronta para publicação, utilizando apenas informações básicas.
 
 ---
 
 ## 🧠 Estrutura da Newsletter
 
-A newsletter gerada deve conter:
+A newsletter gerada deve conter os seguintes blocos:
 
-- 👋 Abertura → contextualizar a semana
-- 🚀 Novidades → apresentar novos produtos ou funcionalidades
-- 🧠 Resumo executivo → visão rápida
-- ❓ FAQ → dúvidas comuns
-- 📬 Encerramento → próximos passos
+- 👋 **Abertura** → contextualizar a semana e o tema  
+- 🚀 **Novidades** → apresentar produtos ou funcionalidades  
+- 🧠 **Resumo executivo** → visão rápida do conteúdo  
+- ❓ **FAQ** → responder dúvidas comuns  
+- 📬 **Encerramento** → próximos passos e direcionamentos  
 
 ---
 
@@ -71,3 +71,35 @@ Gerar uma newsletter pronta para publicar a partir dos dados fornecidos, mantend
 
 📌 Dados de entrada:
 [COLE AQUI]
+🧪 Exemplo de Uso
+SEMANA: 01 a 05 de Abril
+
+NOVIDADE 1
+Nome: Sistema MDM Corporativo
+O que é: plataforma de gerenciamento de dispositivos móveis
+Por que importa: melhora o controle e segurança dos dispositivos
+Pra quem é: equipe de TI
+Como usar: acessar via portal interno
+Status: ativo
+Links: N/A
+CTA: validar dispositivos cadastrados
+📊 Resultado Esperado
+
+A partir dos dados fornecidos, a IA gera automaticamente uma newsletter:
+
+Padronizada
+Clara
+Fácil de ler
+Pronta para uso corporativo
+🚀 Conclusão
+
+Este projeto demonstra como a engenharia de prompts pode ser utilizada para:
+
+Automatizar tarefas repetitivas
+Melhorar a comunicação interna
+Padronizar informações
+Aplicar Inteligência Artificial no ambiente corporativo
+💡 Autor
+
+Rafael Reis
+Profissional de tecnologia focado em suporte técnico, MDM e automação.
